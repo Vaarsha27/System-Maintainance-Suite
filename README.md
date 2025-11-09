@@ -31,7 +31,7 @@ Setup
 
 Clone the repository and enter the project directory:
 
-git clone https://github.com/VarshaAgarwal01/System-Maintainance-Suite.git
+git clone https://github.com/Vaarsha27/System-Maintainance-Suite.git
 cd System-Maintainance-Suite
 
 
